@@ -1,0 +1,20 @@
+{
+  "name": "awacs",
+  "package": "awacs",
+  "version": "1.0.0",
+  "title": "مكتبة awacs — مكتبة awacs للغة APL للغة APL",
+  "description": "مكتبة awacs للغة APL. كلمات عربية للغة APL تلف حزمة awacs.",
+  "entry": "awacs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "awacs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "awacs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-awacs"
+}
