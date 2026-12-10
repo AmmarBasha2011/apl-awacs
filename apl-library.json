@@ -3,7 +3,7 @@
  "package": "awacs",
  "version": "1.0.0",
  "title": "مكتبة awacs للغة APL",
- "description": "مكتبة awacs للغة APL. كلمات عربية للغة APL تلف حزمة awacs.",
+ "description": "بناء سياسات الوصول في AWS بأسماء عربية: الخصائص ودوال المساعدة وتحويلها إلى JSON.",
  "entry": "awacs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
